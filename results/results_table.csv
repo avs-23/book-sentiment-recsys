@@ -1,0 +1,14 @@
+model,n_runs,accuracy,macro_f1,weighted_f1
+LogReg (frozen BERT),3,69.61,69.64,69.64
+CNN-LSTM-GRU,6,65.63,65.63,65.63
+CNN-BiLSTM-GRU,6,65.49,65.56,65.56
+LSTM-CNN,5,65.28,65.20,65.20
+BiLSTM-CNN,5,65.68,65.85,65.85
+Ensemble (val-weighted),5,67.06,67.14,67.14
+Ensemble (equal weights),5,67.06,67.14,67.14
+DistilBERT fine-tuned (1 seed),1,77.07,77.12,77.12
+Stage2: DistilBERT probs only,1,76.84,76.92,76.92
+Stage2: + A review meta,1,77.88,77.94,77.94
+Stage2: + B book meta,1,76.64,76.71,76.71
+Stage2: + C book prior,1,77.12,77.17,77.17
+Stage2: + A + B + C (all extra features),1,78.25,78.29,78.29
